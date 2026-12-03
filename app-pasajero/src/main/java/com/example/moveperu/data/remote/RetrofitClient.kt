@@ -10,11 +10,11 @@ import java.util.concurrent.TimeUnit
 /**
  * Cliente HTTP Retrofit conectado a la API REST en Render (Node.js + Neon PostgreSQL)
  * o al entorno local de desarrollo (10.0.2.2:3000 para emulador Android).
- * No contiene credenciales ni cadenas de conexión de base de datos en el repositorio.
+ * Sin credenciales ni cadenas de conexión de base de datos en el repositorio.
  */
 object RetrofitClient {
-    // URL configurable en BuildConfig / entorno (Render en producción o localhost en pruebas)
-    const val BASE_URL = "http://10.0.2.2:3000/api/"
+    // URL configurable en Render (producción) o http://10.0.2.2:3000/api/ (emulador Android)
+    const val BASE_URL = "https://moveperu-api-node.onrender.com/api/"
 
     private val okHttpClient: OkHttpClient by lazy {
         val logging = HttpLoggingInterceptor().apply {
