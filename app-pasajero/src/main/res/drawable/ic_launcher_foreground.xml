@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Anillo exterior turquesa brillante -->
+    <path
+        android:pathData="M256,96A160,160 0,1 1 256,416A160,160 0,1 1 256,96"
+        android:strokeWidth="14"
+        android:strokeColor="#FF5EEAD4" />
+
+    <!-- Pin de ubicación principal blanco/esmeralda -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M256,108 C186,108 132,162 132,232 C132,316 256,408 256,408 C256,408 380,316 380,232 C380,162 326,108 256,108 Z" />
+
+    <!-- Círculo interior esmeralda oscuro -->
+    <path
+        android:fillColor="#FF0F766E"
+        android:pathData="M256,226m-84,0a84,84 0,1 1 168,0a84,84 0,1 1 -168,0" />
+
+    <!-- Silueta de Pasajero (Cabeza) -->
+    <path
+        android:fillColor="#FFFDE047"
+        android:pathData="M256,182m-26,0a26,26 0,1 1 52,0a26,26 0,1 1 -52,0" />
+
+    <!-- Silueta de Pasajero (Torso + Brazo saludando pidiendo taxi) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M210,278 C210,242 230,222 256,222 C282,222 302,242 302,278 L210,278 Z" />
+    <path
+        android:pathData="M286,236 L318,196"
+        android:strokeWidth="16"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFDE047" />
+</vector>
